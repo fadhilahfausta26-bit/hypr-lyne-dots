@@ -14,7 +14,7 @@
 
 ## 🌌 Overview
 
-**Hypr Lyne Dots** adalah konfigurasi desktop personal berbasis **Arch Linux** dan **Hyprland**, dibangun di atas fondasi **[`lyne-dots`](https://github.com/caioax/lyne-dots)** yang telah disesuaikan untuk pengalaman visual yang bersih, responsif, dan ringan di perangkat **ASUS VivoBook E410KA** (`ArchTempest`).
+**Hypr Lyne Dots** adalah konfigurasi desktop personal berbasis **Arch Linux** dan **Hyprland**, dibangun di atas fondasi **[`caioax/lyne-dots`](https://github.com/caioax/lyne-dots)** yang telah disesuaikan untuk pengalaman visual yang bersih, responsif, dan ringan di perangkat **ASUS VivoBook E410KA** (`ArchTempest`).
 
 Fokus utama dari setup ini adalah keseimbangan antara estetika modern Wayland, animasi jendela yang halus, dan efisiensi penggunaan sumber daya untuk kebutuhan pengembangan perangkat lunak sehari-hari.
 
@@ -24,10 +24,16 @@ Fokus utama dari setup ini adalah keseimbangan antara estetika modern Wayland, a
 
 <div align="center">
 
-### Desktop & Workspace
+### Desktop & System Info
 ![Desktop Preview](previews/desktop.png)
 
-### Shell Overlay
+### Overview & Weather Dashboard
+![Dashboard Preview](previews/dashboard.png)
+
+### Control Center
+![Control Center Preview](previews/control-center.png)
+
+### App Launcher
 ![Launcher Preview](previews/launcher.png)
 
 </div>
