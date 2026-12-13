@@ -27,9 +27,6 @@ Fokus utama dari setup ini adalah keseimbangan antara estetika modern Wayland, a
 ### Desktop & Workspace
 ![Desktop Preview](previews/desktop.png)
 
-### Coding Environment
-![Workflow Preview](previews/workflow.png)
-
 ### Shell Overlay
 ![Launcher Preview](previews/launcher.png)
 
